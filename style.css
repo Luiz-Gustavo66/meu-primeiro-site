@@ -1,0 +1,284 @@
+﻿* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f5f5;
+    color: #151515;
+}
+
+/* MENU */
+
+header {
+    width: 100%;
+    height: 75px;
+    background: #090b0d;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 6%;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    color: white;
+    font-weight: bold;
+    font-size: 14px;
+    line-height: 15px;
+}
+
+.logo span {
+    color: #e50914;
+    font-size: 42px;
+    font-weight: 900;
+}
+
+nav {
+    display: flex;
+    gap: 30px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #e50914;
+}
+
+.botao-whatsapp,
+.botao-principal {
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    padding: 14px 22px;
+    border-radius: 7px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.botao-whatsapp:hover,
+.botao-principal:hover {
+    background: #b90710;
+    transform: translateY(-2px);
+}
+
+/* HERO */
+
+.hero {
+    min-height: 620px;
+    display: flex;
+    align-items: center;
+    padding: 80px 8%;
+    background:
+        linear-gradient(90deg, rgba(0,0,0,0.9), rgba(0,0,0,0.55)),
+        url("https://images.unsplash.com/photo-1487754180451-c456f719a1fc?auto=format&fit=crop&w=1800&q=80");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-texto {
+    max-width: 700px;
+}
+
+.destaque {
+    color: #e50914;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 62px;
+    line-height: 1.05;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #e50914;
+}
+
+.hero p:not(.destaque) {
+    font-size: 21px;
+    line-height: 1.6;
+    margin-bottom: 35px;
+}
+
+/* SERVIÇOS */
+
+.servicos {
+    padding: 90px 7%;
+    text-align: center;
+    background: white;
+}
+
+.servicos h2,
+.sobre h2,
+.contato h2 {
+    font-size: 42px;
+    margin-bottom: 50px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1200px;
+    margin: auto;
+}
+
+.card {
+    padding: 40px 30px;
+    border-radius: 12px;
+    background: white;
+    box-shadow: 0 8px 30px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+}
+
+.icone {
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #666;
+    line-height: 1.6;
+}
+
+/* SOBRE */
+
+.sobre {
+    padding: 100px 10%;
+    background: #090b0d;
+    color: white;
+}
+
+.sobre > div {
+    max-width: 750px;
+}
+
+.sobre h2 {
+    margin-bottom: 25px;
+}
+
+.sobre p:not(.destaque) {
+    color: #ccc;
+    line-height: 1.8;
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+/* CONTATO */
+
+.contato {
+    padding: 100px 20px;
+    text-align: center;
+    background: #f5f5f5;
+}
+
+.contato h2 {
+    margin-bottom: 15px;
+}
+
+.contato p:not(.destaque) {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #050607;
+    color: white;
+    padding: 50px 8%;
+    text-align: center;
+}
+
+footer .logo {
+    justify-content: center;
+    margin-bottom: 25px;
+}
+
+footer p {
+    color: #aaa;
+    margin: 8px;
+}
+
+/* CELULAR */
+
+@media (max-width: 800px) {
+
+    header {
+        height: auto;
+        padding: 15px 20px;
+        flex-wrap: wrap;
+        gap: 15px;
+    }
+
+    nav {
+        order: 3;
+        width: 100%;
+        justify-content: center;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    nav a {
+        font-size: 12px;
+    }
+
+    .botao-whatsapp {
+        padding: 10px 15px;
+        font-size: 12px;
+    }
+
+    .hero {
+        min-height: 550px;
+        padding: 60px 25px;
+    }
+
+    .hero h1 {
+        font-size: 42px;
+    }
+
+    .hero p:not(.destaque) {
+        font-size: 17px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .servicos h2,
+    .sobre h2,
+    .contato h2 {
+        font-size: 32px;
+    }
+}
